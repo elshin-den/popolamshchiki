@@ -1,0 +1,340 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00100000000000000000001 /* DolyaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000001 /* DolyaApp.swift */; };
+		A00100000000000000000002 /* BillModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000002 /* BillModel.swift */; };
+		A00100000000000000000003 /* ReceiptScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000003 /* ReceiptScanner.swift */; };
+		A00100000000000000000008 /* OpenAIReceiptScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0020000000000000000000B /* OpenAIReceiptScanner.swift */; };
+		A00100000000000000000004 /* BillEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000004 /* BillEditorView.swift */; };
+		A00100000000000000000005 /* EditorsAndResults.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000005 /* EditorsAndResults.swift */; };
+		A0010000000000000000000C /* PersonalData.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0020000000000000000000C /* PersonalData.swift */; };
+		A0010000000000000000000D /* ExchangeRates.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0020000000000000000000D /* ExchangeRates.swift */; };
+		A00100000000000000000006 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000006 /* Assets.xcassets */; };
+		A00100000000000000000007 /* DolyaUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000009 /* DolyaUITests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A00A00000000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A00700000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A00400000000000000000001;
+			remoteInfo = Dolya;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A00200000000000000000001 /* DolyaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DolyaApp.swift; sourceTree = "<group>"; };
+		A00200000000000000000002 /* BillModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BillModel.swift; sourceTree = "<group>"; };
+		A00200000000000000000003 /* ReceiptScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReceiptScanner.swift; sourceTree = "<group>"; };
+		A0020000000000000000000B /* OpenAIReceiptScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenAIReceiptScanner.swift; sourceTree = "<group>"; };
+		A00200000000000000000004 /* BillEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BillEditorView.swift; sourceTree = "<group>"; };
+		A00200000000000000000005 /* EditorsAndResults.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorsAndResults.swift; sourceTree = "<group>"; };
+		A0020000000000000000000C /* PersonalData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonalData.swift; sourceTree = "<group>"; };
+		A0020000000000000000000D /* ExchangeRates.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExchangeRates.swift; sourceTree = "<group>"; };
+		A00200000000000000000006 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A00200000000000000000007 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A00200000000000000000008 /* Dolya.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Dolya.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00200000000000000000009 /* DolyaUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DolyaUITests.swift; sourceTree = "<group>"; };
+		A0020000000000000000000A /* DolyaUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DolyaUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		A00300000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A00300000000000000000002 /* Dolya */,
+				A00300000000000000000004 /* DolyaUITests */,
+				A00300000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A00300000000000000000002 /* Dolya */ = {
+			isa = PBXGroup;
+			children = (
+				A00200000000000000000001 /* DolyaApp.swift */,
+				A00200000000000000000002 /* BillModel.swift */,
+				A00200000000000000000003 /* ReceiptScanner.swift */,
+				A0020000000000000000000B /* OpenAIReceiptScanner.swift */,
+				A00200000000000000000004 /* BillEditorView.swift */,
+				A00200000000000000000005 /* EditorsAndResults.swift */,
+				A0020000000000000000000C /* PersonalData.swift */,
+				A0020000000000000000000D /* ExchangeRates.swift */,
+				A00200000000000000000006 /* Assets.xcassets */,
+				A00200000000000000000007 /* Info.plist */,
+			);
+			path = Dolya;
+			sourceTree = "<group>";
+		};
+		A00300000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A00200000000000000000008 /* Dolya.app */,
+				A0020000000000000000000A /* DolyaUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A00300000000000000000004 /* DolyaUITests */ = {
+			isa = PBXGroup;
+			children = (
+				A00200000000000000000009 /* DolyaUITests.swift */,
+			);
+			path = DolyaUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A00400000000000000000001 /* Dolya */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00900000000000000000002 /* Build configuration list for PBXNativeTarget "Dolya" */;
+			buildPhases = (
+				A00500000000000000000001 /* Sources */,
+				A00600000000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Dolya;
+			productName = Dolya;
+			productReference = A00200000000000000000008 /* Dolya.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A00400000000000000000002 /* DolyaUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00900000000000000000003 /* Build configuration list for PBXNativeTarget "DolyaUITests" */;
+			buildPhases = (
+				A00500000000000000000002 /* Sources */,
+				A00600000000000000000002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A00B00000000000000000001 /* PBXTargetDependency */,
+			);
+			name = DolyaUITests;
+			productName = DolyaUITests;
+			productReference = A0020000000000000000000A /* DolyaUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00700000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					A00400000000000000000001 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					A00400000000000000000002 = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = A00400000000000000000001;
+					};
+				};
+			};
+			buildConfigurationList = A00900000000000000000001 /* Build configuration list for PBXProject "Dolya" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ru;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ru,
+				Base,
+			);
+			mainGroup = A00300000000000000000001;
+			productRefGroup = A00300000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A00400000000000000000001 /* Dolya */,
+				A00400000000000000000002 /* DolyaUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A00600000000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00100000000000000000006 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A00600000000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A00500000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00100000000000000000001 /* DolyaApp.swift in Sources */,
+				A00100000000000000000002 /* BillModel.swift in Sources */,
+				A00100000000000000000003 /* ReceiptScanner.swift in Sources */,
+				A00100000000000000000008 /* OpenAIReceiptScanner.swift in Sources */,
+				A00100000000000000000004 /* BillEditorView.swift in Sources */,
+				A00100000000000000000005 /* EditorsAndResults.swift in Sources */,
+				A0010000000000000000000C /* PersonalData.swift in Sources */,
+				A0010000000000000000000D /* ExchangeRates.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A00500000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00100000000000000000007 /* DolyaUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A00B00000000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A00400000000000000000001 /* Dolya */;
+			targetProxy = A00A00000000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A00800000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A00800000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A00800000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Dolya/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.dolya;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A00800000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Dolya/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.dolya;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		A00800000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.dolya.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Dolya;
+			};
+			name = Debug;
+		};
+		A00800000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.dolya.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Dolya;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A00900000000000000000001 /* Build configuration list for PBXProject "Dolya" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00800000000000000000001 /* Debug */,
+				A00800000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A00900000000000000000002 /* Build configuration list for PBXNativeTarget "Dolya" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00800000000000000000003 /* Debug */,
+				A00800000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A00900000000000000000003 /* Build configuration list for PBXNativeTarget "DolyaUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00800000000000000000005 /* Debug */,
+				A00800000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A00700000000000000000001 /* Project object */;
+}
